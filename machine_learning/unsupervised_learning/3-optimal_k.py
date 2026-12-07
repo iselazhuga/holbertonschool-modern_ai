@@ -5,7 +5,7 @@ K_Means = __import__('2-k_means').K_Means
 
 
 def optimal_k(X, max_clusters, random_state):
-    """Evaluate K-Means clustering for k from 2 to max_clusters.
+    """Evaluate K-Means clustering for k = 2 to max_clusters.
 
     Args:
         X (numpy.ndarray): data of shape (n_samples, n_features)
